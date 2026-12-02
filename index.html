@@ -1,42 +1,1264 @@
-<h1>Müzik Nedir?</h1>
-<p>Müzik; sesin ve sessizliğin belirli bir zaman diliminde; ritim, melodi, armoni ve tını unsurlarıyla anlamlı bir biçimde düzenlenerek duygu, düşünce veya hayallerin dışa vurulduğu evrensel bir sanat dalıdır..</p>
-<h1>İnsanlar neden müzik dinleme ihtiyacı hisseder?</h1>
-<p>İnsanlar müzik dinleme ihtiyacı hisseder çünkü müzik beyinde dopamin ve endorfin gibi mutluluk kimyasallarının salınımını tetikler, duygusal düzenleme sağlar ve stresi azaltır. Beynin ödül mekanizmasını uyaran bu ritim ve melodiler, bireylerin ruh halini dengelemesine yardımcı olur.</p>
-<p>Dopamin ve endorfin, beyinde ve sinir sisteminde üretilen, hislerimizi, motivasyonumuzu ve bedenimizin fiziksel tepkilerini düzenleyen kimyasal mesajcılardır (nörotransmitter). Halk arasında ikisi de "mutluluk hormonu" olarak anılsa da görevleri ve tetiklenme şekilleri farklıdır.</p>
-<h1>Müziğin insan vücuduna etkileri nelerdir?</h1>
-<p> 
-Beyin ve Sinir Sistemi Üzerindeki Etkiler
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>muzikveinsan | Müziğin İnsan Üzerindeki Etkileri</title>
+    
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        midnight: '#0B0E17',
+                        obsidian: '#131826',
+                        cardbg: '#192033',
+                        amberaccent: '#F59E0B',
+                        goldwarm: '#FBBF24',
+                        coralsoft: '#FB7185',
+                        violetpulse: '#8B5CF6',
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
 
-• Dopamin ve Endorfin: Ritmik ve sevilen müzikler, beynin ödül merkezini tetikleyerek mutluluk hissi verir.
-• Kortizol Seviyesi: Yavaş tempolu ve sakin müzikler stres hormonu kortizolu düşürerek derin bir rahatlama sağlar.
-• Bilişsel Performans: Sözsüz ve hafif enstrümantal müzikler konsantrasyonu ve odaklanmayı artırabilir.
+    <style>
+        /* Özel Kaydırma Çubuğu ve Temel Stiller */
+        body {
+            background-color: #0B0E17;
+            color: #F3F4F6;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
 
-Fiziksel ve Fizyolojik Etkiler
+        /* Sanal Sayfa Geçiş Animasyonları */
+        .page-view {
+            display: none;
+            opacity: 0;
+            transform: translateY(14px);
+            transition: opacity 0.45s cubic-bezier(0.16, 1, 0.3, 1), transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+        }
 
-• Kalp ve Dolaşım: Müziğin temposu doğrudan kalp atış hızını ve kan basıncını etkiler; yavaş müzikler sakinleştirir, hızlı müzikler ise sabahları enerji verir.
-• Uyku Düzeni: Yatmadan önce dinlenen düşük tempolu sesler uykuya dalış süresini kısaltır.
-• Ağrı Yönetimi: Dikkati başka yöne çekerek ve kaygıyı azaltarak kronik veya ameliyat sonrası ağrıların hafiflemesine destek olur.
+        .page-view.active {
+            display: block;
+        }
 
-Psikolojik ve Sosyal Katkılar
+        .page-view.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
 
-• Ruh Hali: Kaygı ve depresif belirtileri hafifletmede tamamlayıcı bir araç olarak kullanılır.
-• Egzersiz Motivasyonu: Yürüyüş veya spor temposuna uygun ritimler, yorgunluk hissini azaltıp dayanıklılığı artırır.</p>
-<h1>Uzun süre müziğe hiç maruz kalmazsak nolur?</h1>
-<p>Uzun süre müziğe maruz kalmamanın (müzik dinlememenin) doğrudan hayati bir tehlikesi veya tıbbi bir hastalığa yol açtığına dair kanıtlanmış bir durum yoktur. Ancak müzik; insan psikolojisi, beyin fonksiyonları ve günlük motivasyon üzerinde güçlü bir uyarıcı olduğundan, ondan tamamen uzak kalmak yaşam kalitenizde ve ruh halinizde bazı belirgin değişikliklere yol açabilir.
-Müziksiz uzun bir dönemin getirebileceği olası etkiler şunlardır:
+        /* Aktif Menü Linki Alt Çizgisi */
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0%;
+            height: 2px;
+            background: linear-gradient(90deg, #F59E0B, #FB7185);
+            transition: width 0.3s ease;
+            border-radius: 999px;
+        }
+        .nav-link.active-nav::after,
+        .nav-link:hover::after {
+            width: 100%;
+        }
 
-🧠 Psikolojik ve Zihinsel Etkiler
+        /* Cam Efektli Kartlar */
+        .glass-panel {
+            background: rgba(25, 32, 51, 0.65);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
 
-• Stres Yönetiminde Zorlanma: Müzik, vücuttaki stres hormonu olan kortizol seviyesini düşürmeye yardımcı olur. Müzikten uzak kalındığında, günlük stresle başa çıkmak ve rahatlamak zorlaşabilir.
-• Duygusal İfade Eksikliği: Müzik, kelimelerle ifade edilemeyen duyguların dışarı vurulmasını (katarsis) sağlar. Bu kaynaktan mahrum kalmak, bastırılmış duyguların birikmesine neden olabilir.
-• Motivasyon ve Odaklanma Düşüşü: Özellikle spor yaparken, çalışırken veya rutin işlerle uğraşırken müzik dinlemek dopamin salgılanmasını tetikler. Müzik olmadığında bu işlerdeki verimlilik ve odaklanma süresi azalabilir.
+        /* Beyin Noktası Parlama Efekti */
+        .brain-node {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .brain-node:hover, .brain-node.selected-node {
+            transform: scale(1.22);
+            filter: drop-shadow(0 0 12px rgba(245, 158, 11, 0.85));
+        }
 
-🧬 Beyin Sağlığı ve Bilişsel Etkiler
+        /* Range Slider Özelleştirme */
+        input[type=range] {
+            -webkit-appearance: none;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background: #F59E0B;
+            cursor: pointer;
+            margin-top: -7px;
+            box-shadow: 0 0 12px rgba(245, 158, 11, 0.6);
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 6px;
+            cursor: pointer;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 999px;
+        }
 
-• Beyin Esnekliğinin (Nöroplastisite) Yavaşlaması: Düzenli müzik dinlemek veya bir enstrüman çalmak, beynin farklı bölgeleri arasındaki bağı güçlendirir. Müzikten uzun süre uzak kalmak beyindeki bu aktif jimnastiği azaltır.
-• Hafıza ve Çağrışım Azlığı: Müzik, anıları ve geçmiş deneyimleri tetikleyen en güçlü unsurlardan biridir. Müziksiz bir yaşam, zihindeki bu nostaljik ve duygusal çağrışımların azalması anlamına gelir.
+        /* Kalp Atışı Animasyonu */
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            15% { transform: scale(1.22); }
+            30% { transform: scale(1); }
+            45% { transform: scale(1.14); }
+        }
+        .heart-pulse {
+            animation: heartbeat var(--beat-duration, 0.85s) infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-amberaccent selection:text-midnight">
 
-🛡️ İşitme Sağlığı Açısından (Olumlu Tarafı)
+    <!-- Arka Plan Işık Huzmeleri -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div class="absolute -top-40 -left-40 w-96 h-96 bg-amberaccent/10 rounded-full blur-[130px]"></div>
+        <div class="absolute top-1/3 -right-32 w-[28rem] h-[28rem] bg-violetpulse/10 rounded-full blur-[140px]"></div>
+        <div class="absolute -bottom-32 left-1/3 w-96 h-96 bg-coralsoft/10 rounded-full blur-[130px]"></div>
+    </div>
 
-Madalyonun diğer yüzüne bakıldığında, müziğe maruz kalmamak kulak sağlığınız için harika bir dinlenme dönemidir. Kulaklıkla uzun süre yüksek sesli müzik dinlemek, iç kulaktaki hassas tüy hücrelerine zarar vererek kalıcı işitme kaybına ve kulak çınlamasına (tinnitus) yol açabilir. Müzikten (ve genel olarak gürültüden) uzak durmak, kulaklarınızın biyolojik olarak dinlenmesini sağlar</p>
+    <!-- Üst Navigasyon (Navbar) -->
+    <header class="sticky top-0 z-50 glass-panel border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Marka Logosu -->
+                <a href="#anasayfa" data-route="anasayfa" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amberaccent via-coralsoft to-violetpulse p-[1.5px] shadow-lg shadow-amberaccent/20">
+                        <div class="w-full h-full bg-midnight rounded-[10px] flex items-center justify-center">
+                            <svg class="w-5 h-5 text-goldwarm group-hover:scale-110 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 18V5l12-2v13" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="6" cy="18" r="3"/>
+                                <circle cx="18" cy="16" r="3"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <span class="font-serif text-2xl font-bold tracking-tight bg-gradient-to-r from-white via-amber-100 to-goldwarm bg-clip-text text-transparent">
+                        muzikveinsan
+                    </span>
+                </a>
 
+                <!-- Masaüstü Menü -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#anasayfa" data-route="anasayfa" class="nav-link text-sm font-medium text-gray-300 hover:text-white transition-colors py-1">Ana Sayfa</a>
+                    <a href="#beyin" data-route="beyin" class="nav-link text-sm font-medium text-gray-300 hover:text-white transition-colors py-1">Beyin & Nöroloji</a>
+                    <a href="#duygu" data-route="duygu" class="nav-link text-sm font-medium text-gray-300 hover:text-white transition-colors py-1">Duygu & Psikoloji</a>
+                    <a href="#beden" data-route="beden" class="nav-link text-sm font-medium text-gray-300 hover:text-white transition-colors py-1">Beden & Performans</a>
+                    <a href="#tarih" data-route="tarih" class="nav-link text-sm font-medium text-gray-300 hover:text-white transition-colors py-1">Tarih & Kültür</a>
+                </nav>
+
+                <!-- Hızlı Ses Terapisi Butonu (Masaüstü) & Mobil Menü Butonu -->
+                <div class="flex items-center gap-3">
+                    <button onclick="navigateTo('duygu')" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold bg-amberaccent/15 text-goldwarm border border-amberaccent/30 hover:bg-amberaccent hover:text-midnight transition-all">
+                        <span class="w-2 h-2 rounded-full bg-amberaccent animate-ping"></span>
+                        Ses Terapisi
+                    </button>
+
+                    <button id="mobile-menu-btn" aria-label="Menüyü Aç" class="md:hidden p-2.5 rounded-xl bg-white/5 text-gray-200 hover:bg-white/10 focus:outline-none">
+                        <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                        <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobil Açılır Menü -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-white/10 bg-obsidian/95 backdrop-blur-xl px-4 pt-3 pb-6 space-y-2">
+            <a href="#anasayfa" data-route="anasayfa" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-white/5">Ana Sayfa</a>
+            <a href="#beyin" data-route="beyin" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-white/5">Beyin & Nöroloji</a>
+            <a href="#duygu" data-route="duygu" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-white/5">Duygu & Psikoloji</a>
+            <a href="#beden" data-route="beden" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-white/5">Beden & Performans</a>
+            <a href="#tarih" data-route="tarih" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-white/5">Tarih & Kültür</a>
+        </div>
+    </header>
+
+    <!-- ANA İÇERİK ALANI (Sanal Sayfalar Konteyneri) -->
+    <main class="flex-grow relative z-10 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+
+        <!-- ========================================================= -->
+        <!-- SAYFA 1: ANA SAYFA (#anasayfa)                            -->
+        <!-- ========================================================= -->
+        <section id="page-anasayfa" class="page-view">
+            <!-- Hero Bölümü -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center py-6 lg:py-12">
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-medium text-goldwarm">
+                        <span>Nörobilim • Psikoloji • Akustik Şifa</span>
+                    </div>
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-white">
+                        Ses Dalgalarının <span class="italic bg-gradient-to-r from-amberaccent via-coralsoft to-violetpulse bg-clip-text text-transparent">İnsan Ruhuna</span> ve Bedenine Dokunuşu
+                    </h1>
+                    <p class="text-gray-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+                        Müzik yalnızca kulağımıza ulaşan titreşimler bütünü değildir; beynimizin kimyasını değiştiren, kalp ritmimizi düzenleyen, hafızamızı canlandıran ve binlerce yıldır insanlığı iyileştiren evrensel bir dildir.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <button onclick="navigateTo('beyin')" class="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-amberaccent to-coralsoft text-midnight font-bold text-sm shadow-lg shadow-amberaccent/25 hover:opacity-95 transition-all transform hover:-translate-y-0.5">
+                            Beyindeki Etkisini Keşfet
+                        </button>
+                        <button onclick="navigateTo('duygu')" class="px-6 py-3.5 rounded-2xl glass-panel text-white font-semibold text-sm hover:bg-white/10 transition-all">
+                            Frekans & Ruh Hali Terapisi
+                        </button>
+                    </div>
+                </div>
+
+                <!-- İnteraktif Ses Dalgası Kanvası -->
+                <div class="lg:col-span-5">
+                    <div class="glass-panel rounded-3xl p-6 border border-white/10 shadow-2xl relative overflow-hidden">
+                        <div class="flex items-center justify-between mb-4">
+                            <div>
+                                <h3 class="text-sm font-semibold text-white">Canlı Harmonik Dalga Simülasyonu</h3>
+                                <p class="text-xs text-gray-400">Etkileşim için dalga üzerine dokunun veya frekansı değiştirin</p>
+                            </div>
+                            <span id="wave-mode-badge" class="px-2.5 py-1 rounded-lg bg-amberaccent/20 text-goldwarm text-xs font-mono">432 Hz</span>
+                        </div>
+                        
+                        <div class="relative w-full h-56 rounded-2xl bg-midnight/80 overflow-hidden border border-white/5">
+                            <canvas id="heroWaveCanvas" class="w-full h-full cursor-pointer"></canvas>
+                        </div>
+
+                        <div class="mt-4 flex items-center justify-between gap-2">
+                            <button onclick="setHeroWavePreset(1.2, 28, 'Alfa Dalgaları (Dinginlik)')" class="flex-1 py-2 px-2 rounded-xl bg-white/5 hover:bg-amberaccent/20 text-xs text-gray-300 hover:text-goldwarm transition-colors">Alfa (Dingin)</button>
+                            <button onclick="setHeroWavePreset(2.5, 42, 'Dopamin Zirvesi (Coşku)')" class="flex-1 py-2 px-2 rounded-xl bg-white/5 hover:bg-coralsoft/20 text-xs text-gray-300 hover:text-coralsoft transition-colors">Coşku</button>
+                            <button onclick="setHeroWavePreset(0.7, 20, 'Teta Dalgaları (Derin Odak)')" class="flex-1 py-2 px-2 rounded-xl bg-white/5 hover:bg-violetpulse/20 text-xs text-gray-300 hover:text-violetpulse transition-colors">Derin Odak</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hızlı Keşif Kartları (4 Ana Boyut) -->
+            <div class="mt-12">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+                    <div>
+                        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white">Dört Boyutta Müzik ve İnsan</h2>
+                        <p class="text-gray-400 text-sm mt-1">Her bir bölümü ayrı bir deneyim alanı olarak keşfedin.</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Kart 1: Beyin -->
+                    <div onclick="navigateTo('beyin')" class="group cursor-pointer glass-panel rounded-3xl p-6 hover:border-amberaccent/50 transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-amberaccent/15 text-amberaccent flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+                            </div>
+                            <h3 class="font-serif text-xl font-bold text-white mb-2">Beyin & Nöroloji</h3>
+                            <p class="text-sm text-gray-400 leading-relaxed">Dopamin salınımı, sinaptik bağlantılar, hipokampal bellek tetikleyicileri ve nöroplastisite haritası.</p>
+                        </div>
+                        <div class="mt-6 flex items-center text-xs font-semibold text-goldwarm group-hover:translate-x-1 transition-transform">
+                            <span>Bölümü İncele</span>
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                        </div>
+                    </div>
+
+                    <!-- Kart 2: Duygu -->
+                    <div onclick="navigateTo('duygu')" class="group cursor-pointer glass-panel rounded-3xl p-6 hover:border-coralsoft/50 transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-coralsoft/15 text-coralsoft flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                            </div>
+                            <h3 class="font-serif text-xl font-bold text-white mb-2">Duygu & Psikoloji</h3>
+                            <p class="text-sm text-gray-400 leading-relaxed">Kortizol düşüşü, duygusal katarsis ve ruh halinize özel interaktif binaural frekans üreteci.</p>
+                        </div>
+                        <div class="mt-6 flex items-center text-xs font-semibold text-coralsoft group-hover:translate-x-1 transition-transform">
+                            <span>Terapiyi Başlat</span>
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                        </div>
+                    </div>
+
+                    <!-- Kart 3: Beden -->
+                    <div onclick="navigateTo('beden')" class="group cursor-pointer glass-panel rounded-3xl p-6 hover:border-violetpulse/50 transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-violetpulse/15 text-violetpulse flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                            </div>
+                            <h3 class="font-serif text-xl font-bold text-white mb-2">Beden & Performans</h3>
+                            <p class="text-sm text-gray-400 leading-relaxed">Kalp ritmi senkronizasyonu (entrainment), egzersiz dayanıklılığı ve interaktif BPM simülatörü.</p>
+                        </div>
+                        <div class="mt-6 flex items-center text-xs font-semibold text-violetpulse group-hover:translate-x-1 transition-transform">
+                            <span>Simülatörü Aç</span>
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                        </div>
+                    </div>
+
+                    <!-- Kart 4: Tarih -->
+                    <div onclick="navigateTo('tarih')" class="group cursor-pointer glass-panel rounded-3xl p-6 hover:border-emerald-400/50 transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                            </div>
+                            <h3 class="font-serif text-xl font-bold text-white mb-2">Tarih & Kültür</h3>
+                            <p class="text-sm text-gray-400 leading-relaxed">Antik şamanik ritüellerden Osmanlı darüşşifalarındaki makam tedavilerine uzanan tarihsel yolculuk.</p>
+                        </div>
+                        <div class="mt-6 flex items-center text-xs font-semibold text-emerald-400 group-hover:translate-x-1 transition-transform">
+                            <span>Zaman Çizelgesi</span>
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SAYFA 2: BEYİN VE NÖROLOJİ (#beyin)                       -->
+        <!-- ========================================================= -->
+        <section id="page-beyin" class="page-view">
+            <div class="mb-8">
+                <span class="text-xs font-bold uppercase tracking-widest text-amberaccent">Bölüm 01 • Nörobilim</span>
+                <h1 class="font-serif text-3xl sm:text-5xl font-bold text-white mt-2">Beyin ve Nörolojik Senfoni</h1>
+                <p class="text-gray-300 mt-3 max-w-3xl text-base leading-relaxed">
+                    Müzik dinlediğimizde veya bir enstrüman çaldığımızda beynimizde adeta bir havai fişek gösterisi başlar. Aynı anda işitsel, motor, duygusal ve bellek merkezleri senkronize biçimde ateşlenir.
+                </p>
+            </div>
+
+            <!-- İnteraktif Beyin Bölgeleri Modülü -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center glass-panel rounded-3xl p-6 sm:p-8 mb-10">
+                <!-- Sol: İnteraktif SVG Beyin Haritası -->
+                <div class="lg:col-span-6 flex flex-col items-center">
+                    <div class="text-xs text-gray-400 mb-3 text-center">Beyin üzerindeki ışıklı bölgelere tıklayarak müziğin etkisini inceleyin</div>
+                    <div class="relative w-full max-w-md aspect-[4/3] bg-midnight/70 rounded-2xl p-4 border border-white/5 flex items-center justify-center">
+                        <svg viewBox="0 0 400 300" class="w-full h-full">
+                            <!-- Stilize Beyin Silüeti -->
+                            <path d="M110,210 C75,210 55,180 60,145 C50,115 70,75 105,65 C130,40 185,35 225,50 C270,55 315,85 325,130 C335,170 305,205 265,210 C250,235 220,245 195,235 L185,265 L155,265 L160,220 C140,222 125,218 110,210 Z" 
+                                  fill="rgba(245, 158, 11, 0.08)" stroke="rgba(255,255,255,0.25)" stroke-width="2.5"/>
+                            <!-- Kıvrım Çizgileri -->
+                            <path d="M115,110 Q150,95 180,120 T250,110 M100,155 Q145,140 185,165 T275,155 M155,70 Q175,105 165,140" 
+                                  fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="2" stroke-linecap="round"/>
+                            
+                            <!-- 1. İşitsel Korteks (Temporal Lob) -->
+                            <g class="brain-node selected-node" data-region="auditory" onclick="selectBrainRegion('auditory')">
+                                <circle cx="195" cy="165" r="18" fill="rgba(245, 158, 11, 0.25)"/>
+                                <circle cx="195" cy="165" r="8" fill="#F59E0B"/>
+                            </g>
+
+                            <!-- 2. Nucleus Accumbens (Ödül & Dopamin) -->
+                            <g class="brain-node" data-region="dopamine" onclick="selectBrainRegion('dopamine')">
+                                <circle cx="150" cy="145" r="18" fill="rgba(251, 113, 133, 0.25)"/>
+                                <circle cx="150" cy="145" r="8" fill="#FB7185"/>
+                            </g>
+
+                            <!-- 3. Hipokampus (Bellek) -->
+                            <g class="brain-node" data-region="hippocampus" onclick="selectBrainRegion('hippocampus')">
+                                <circle cx="220" cy="190" r="18" fill="rgba(139, 92, 246, 0.25)"/>
+                                <circle cx="220" cy="190" r="8" fill="#8B5CF6"/>
+                            </g>
+
+                            <!-- 4. Prefrontal Korteks (Odak & Karar) -->
+                            <g class="brain-node" data-region="prefrontal" onclick="selectBrainRegion('prefrontal')">
+                                <circle cx="100" cy="125" r="18" fill="rgba(52, 211, 153, 0.25)"/>
+                                <circle cx="100" cy="125" r="8" fill="#34D399"/>
+                            </g>
+
+                            <!-- 5. Serebellum (Ritim & Motor) -->
+                            <g class="brain-node" data-region="cerebellum" onclick="selectBrainRegion('cerebellum')">
+                                <circle cx="265" cy="215" r="18" fill="rgba(56, 189, 248, 0.25)"/>
+                                <circle cx="265" cy="215" r="8" fill="#38BDF8"/>
+                            </g>
+                        </svg>
+                    </div>
+
+                    <!-- Hızlı Seçim Hapları -->
+                    <div class="flex flex-wrap justify-center gap-2 mt-4">
+                        <button onclick="selectBrainRegion('auditory')" class="px-3 py-1.5 rounded-full text-xs font-medium bg-amberaccent/20 text-goldwarm border border-amberaccent/40">İşitsel Korteks</button>
+                        <button onclick="selectBrainRegion('dopamine')" class="px-3 py-1.5 rounded-full text-xs font-medium bg-coralsoft/20 text-coralsoft border border-coralsoft/40">Ödül Merkezi</button>
+                        <button onclick="selectBrainRegion('hippocampus')" class="px-3 py-1.5 rounded-full text-xs font-medium bg-violetpulse/20 text-violetpulse border border-violetpulse/40">Hipokampus</button>
+                        <button onclick="selectBrainRegion('prefrontal')" class="px-3 py-1.5 rounded-full text-xs font-medium bg-emerald-500/20 text-emerald-400 border border-emerald-500/40">Prefrontal Korteks</button>
+                        <button onclick="selectBrainRegion('cerebellum')" class="px-3 py-1.5 rounded-full text-xs font-medium bg-sky-500/20 text-sky-400 border border-sky-500/40">Serebellum</button>
+                    </div>
+                </div>
+
+                <!-- Sağ: Seçili Beyin Bölgesi Detay Kartı -->
+                <div class="lg:col-span-6 space-y-5">
+                    <div id="brain-detail-card" class="bg-midnight/80 rounded-2xl p-6 border border-white/10 transition-all">
+                        <div class="flex items-center justify-between mb-3">
+                            <span id="brain-tag" class="px-3 py-1 rounded-lg bg-amberaccent/20 text-goldwarm text-xs font-semibold">Ses İşleme & Analiz</span>
+                            <span id="brain-neurotransmitter" class="text-xs font-mono text-gray-400">Nörotransmitter: Glutamat</span>
+                        </div>
+                        <h3 id="brain-title" class="font-serif text-2xl font-bold text-white mb-3">İşitsel Korteks (Temporal Lob)</h3>
+                        <p id="brain-desc" class="text-gray-300 text-sm leading-relaxed mb-5">
+                            Kulaktan gelen mekanik ses titreşimleri kokleada elektrik sinyallerine dönüştükten sonra ilk olarak işitsel kortekse ulaşır. Burada perde (frekans), tını, armoni ve ritmik örüntüler milisaniyeler içinde ayrıştırılır.
+                        </p>
+                        <div class="p-4 rounded-xl bg-white/5 border border-white/5">
+                            <div class="text-xs font-semibold text-goldwarm mb-1">Bilimsel Bulgu:</div>
+                            <p id="brain-fact" class="text-xs text-gray-400 leading-relaxed">
+                                Düzenli müzik eğitimi alan bireylerde işitsel korteksin gri madde hacminin %30'a kadar daha yoğun olduğu gözlemlenmiştir.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 Temel Nörolojik Etki Kartı -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="glass-panel rounded-2xl p-6">
+                    <h4 class="font-serif text-lg font-bold text-goldwarm mb-2">Dopamin ve "Ürperti" (Frisson)</h4>
+                    <p class="text-sm text-gray-300 leading-relaxed">
+                        Sevilen bir melodinin zirve noktasında beyin, tıpkı lezzetli bir yemek veya başarı anında olduğu gibi striatum bölgesinde dopamin salgılar. Bu durum tüylerin diken diken olmasına (frisson) yol açar.
+                    </p>
+                </div>
+                <div class="glass-panel rounded-2xl p-6">
+                    <h4 class="font-serif text-lg font-bold text-coralsoft mb-2">Nöroplastisite ve Korpus Kallozum</h4>
+                    <p class="text-sm text-gray-300 leading-relaxed">
+                        Müzikle uğraşmak beynin sağ ve sol yarımkürelerini bağlayan köprü olan <em>korpus kallozum</em>u kalınlaştırır. Bu da analitik düşünce ile yaratıcılık arasındaki iletişimi hızlandırır.
+                    </p>
+                </div>
+                <div class="glass-panel rounded-2xl p-6">
+                    <h4 class="font-serif text-lg font-bold text-violetpulse mb-2">Alzheimer ve Müzikal Bellek</h4>
+                    <p class="text-sm text-gray-300 leading-relaxed">
+                        Müzikal hafıza beynin hasara en dirençli ağlarında saklanır. İleri evre demans hastaları bile gençlik yıllarına ait şarkıları duyduklarında anılarını ve kelimelerini yeniden hatırlayabilir.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SAYFA 3: DUYGU VE PSİKOLOJİ (#duygu)                      -->
+        <!-- ========================================================= -->
+        <section id="page-duygu" class="page-view">
+            <div class="mb-8">
+                <span class="text-xs font-bold uppercase tracking-widest text-coralsoft">Bölüm 02 • Psikoloji & Akustik Terapi</span>
+                <h1 class="font-serif text-3xl sm:text-5xl font-bold text-white mt-2">Duygu Düzenleme ve Ses Terapisi</h1>
+                <p class="text-gray-300 mt-3 max-w-3xl text-base leading-relaxed">
+                    Müzik, amigdala aktivitesini yatıştırarak stres hormonu kortizolü düşürür ve oksitosin ile serotonin salınımını destekler. Aşağıdaki interaktif araçla mevcut ruh halinize uygun frekansı deneyimleyin.
+                </p>
+            </div>
+
+            <!-- İnteraktif Ruh Hali & Web Audio API Frekans Oynatıcı -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-10">
+                <!-- Sol: Ruh Hali Seçimi -->
+                <div class="lg:col-span-7 glass-panel rounded-3xl p-6 sm:p-8">
+                    <h2 class="font-serif text-2xl font-bold text-white mb-2">Şu An Nasıl Hissediyorsunuz?</h2>
+                    <p class="text-sm text-gray-400 mb-6">Bir ruh hali seçin; size özel müzik önerisini ve iyileştirici binaural/harmonik frekansı hazırlayalım.</p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4" id="mood-buttons">
+                        <button onclick="selectMood('stress')" data-mood="stress" class="mood-btn text-left p-4 rounded-2xl bg-midnight/80 border border-amberaccent/50 transition-all hover:bg-white/5">
+                            <div class="flex items-center justify-between mb-1">
+                                <span class="font-bold text-white">Stresli & Gergin</span>
+                                <span class="text-xs font-mono text-goldwarm">432 Hz • Alfa</span>
+                            </div>
+                            <p class="text-xs text-gray-400">Kortizol seviyesini düşüren yumuşak armoniler ve yavaş tempo.</p>
+                        </button>
+
+                        <button onclick="selectMood('focus')" data-mood="focus" class="mood-btn text-left p-4 rounded-2xl bg-midnight/80 border border-white/10 transition-all hover:bg-white/5">
+                            <div class="flex items-center justify-between mb-1">
+                                <span class="font-bold text-white">Dağınık & Odak Arayan</span>
+                                <span class="text-xs font-mono text-violetpulse">40 Hz • Gama</span>
+                            </div>
+                            <p class="text-xs text-gray-400">Bilişsel berraklık ve derin çalışma (deep work) için ritmik frekans.</p>
+                        </button>
+
+                        <button onclick="selectMood('sad')" data-mood="sad" class="mood-btn text-left p-4 rounded-2xl bg-midnight/80 border border-white/10 transition-all hover:bg-white/5">
+                            <div class="flex items-center justify-between mb-1">
+                                <span class="font-bold text-white">Hüzünlü & Yorgun</span>
+                                <span class="text-xs font-mono text-coralsoft">528 Hz • Şifa</span>
+                            </div>
+                            <p class="text-xs text-gray-400">Duygusal şefkat, içsel sıcaklık ve serotonin desteği.</p>
+                        </button>
+
+                        <button onclick="selectMood('sleep')" data-mood="sleep" class="mood-btn text-left p-4 rounded-2xl bg-midnight/80 border border-white/10 transition-all hover:bg-white/5">
+                            <div class="flex items-center justify-between mb-1">
+                                <span class="font-bold text-white">Uykusuz & Huzursuz</span>
+                                <span class="text-xs font-mono text-sky-400">174 Hz • Delta</span>
+                            </div>
+                            <p class="text-xs text-gray-400">Sinir sistemini yavaşlatan derin bas ve uyku öncesi dinginlik.</p>
+                        </button>
+                    </div>
+
+                    <!-- Seçilen Ruh Hali Tavsiye Kutusu -->
+                    <div class="mt-6 p-5 rounded-2xl bg-gradient-to-r from-amberaccent/10 via-coralsoft/10 to-violetpulse/10 border border-white/10">
+                        <div class="text-xs font-semibold uppercase tracking-wider text-goldwarm mb-1">Psikolojik & Müzikal Reçete</div>
+                        <h4 id="mood-rec-title" class="font-serif text-lg font-bold text-white">Doğal Dinginlik ve Parasempatik Aktivasyon</h4>
+                        <p id="mood-rec-desc" class="text-sm text-gray-300 mt-1 leading-relaxed">
+                            60-70 BPM aralığındaki akustik piyano, ney veya ambient yaylılar kalp atışınızı yavaşlatarak "savaş ya da kaç" tepkisini kapatır.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Sağ: Web Audio API Sentezleyici Oynatıcı -->
+                <div class="lg:col-span-5 glass-panel rounded-3xl p-6 sm:p-8 flex flex-col justify-between border border-amberaccent/20">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-full bg-coralsoft/20 text-coralsoft text-xs font-semibold">Web Audio Canlı Sentez</span>
+                            <span id="audio-status-dot" class="w-3 h-3 rounded-full bg-gray-600"></span>
+                        </div>
+                        <h3 id="player-freq-title" class="font-serif text-2xl font-bold text-white">432 Hz — Doğal Harmoni</h3>
+                        <p id="player-freq-sub" class="text-xs text-gray-400 mt-1">Stres azaltıcı sıcak sinüs + beşli armonik katman</p>
+
+                        <!-- Görsel Ses Halkası -->
+                        <div class="my-8 flex items-center justify-center">
+                            <div id="audio-visualizer-ring" class="w-40 h-40 rounded-full border-2 border-amberaccent/30 flex flex-col items-center justify-center bg-midnight/90 shadow-inner transition-all duration-500">
+                                <span id="player-hz-display" class="font-mono text-3xl font-bold text-goldwarm">432</span>
+                                <span class="text-xs text-gray-400 uppercase tracking-widest mt-1">Hertz</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <!-- Ses Seviyesi -->
+                        <div>
+                            <div class="flex justify-between text-xs text-gray-400 mb-1.5">
+                                <span>Ambiyans Ses Seviyesi</span>
+                                <span id="volume-label">%35</span>
+                            </div>
+                            <input type="range" id="volume-slider" min="0" max="100" value="35" class="w-full">
+                        </div>
+
+                        <!-- Oynat / Durdur Butonu -->
+                        <button id="toggle-audio-btn" onclick="toggleTherapyAudio()" class="w-full py-4 rounded-2xl bg-gradient-to-r from-amberaccent to-coralsoft text-midnight font-bold text-sm shadow-lg shadow-amberaccent/20 hover:opacity-95 transition-all flex items-center justify-center gap-2">
+                            <svg id="play-icon" class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z"/></svg>
+                            <svg id="stop-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8 7a1 1 0 00-1 1v4a1 1 0 001 1h4a1 1 0 001-1V8a1 1 0 00-1-1H8z" clip-rule="evenodd"/></svg>
+                            <span id="audio-btn-text">Terapi Sesini Başlat</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Psikolojik Mekanizmalar -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="glass-panel rounded-2xl p-6">
+                    <h4 class="font-serif text-lg font-bold text-white mb-2">Duygusal Katarsis (Arınma)</h4>
+                    <p class="text-sm text-gray-300 leading-relaxed">
+                        Hüzünlü müzik dinlemek paradoksal biçimde insanı mutlu eder. Çünkü müzik, gerçek bir kayıp acısı yaşatmadan bastırılmış duyguların güvenli bir alanda boşalmasını (katarsis) sağlar ve prolaktin hormonu salgılatarak teselli hissi verir.
+                    </p>
+                </div>
+                <div class="glass-panel rounded-2xl p-6">
+                    <h4 class="font-serif text-lg font-bold text-white mb-2">Kortizol ve Bağışıklık Sistemi</h4>
+                    <p class="text-sm text-gray-300 leading-relaxed">
+                        Klinik araştırmalar, cerrahi operasyonlar öncesinde 30 dakika dingin müzik dinleyen hastaların kanındaki kortizol (stres) seviyesinin belirgin şekilde düştüğünü ve immünoglobulin A (bağışıklık antikoru) üretiminin arttığını kanıtlamıştır.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SAYFA 4: BEDEN VE PERFORMANS (#beden)                     -->
+        <!-- ========================================================= -->
+        <section id="page-beden" class="page-view">
+            <div class="mb-8">
+                <span class="text-xs font-bold uppercase tracking-widest text-violetpulse">Bölüm 03 • Fizyoloji & Biyoritim</span>
+                <h1 class="font-serif text-3xl sm:text-5xl font-bold text-white mt-2">Beden, Kalp Ritmi ve Fiziksel Performans</h1>
+                <p class="text-gray-300 mt-3 max-w-3xl text-base leading-relaxed">
+                    İnsan bedeni ritmik bir organizmadır. Kalp atışımız, solunum hızımız ve adım tempomuz dışarıdan gelen müzikal ritimle (BPM - Dakikadaki Vuruş Sayısı) doğal olarak senkronize olma eğilimindedir; buna <strong>"Ritim Senkronizasyonu" (Entrainment)</strong> denir.
+                </p>
+            </div>
+
+            <!-- İnteraktif BPM & Kalp Atışı Simülatörü -->
+            <div class="glass-panel rounded-3xl p-6 sm:p-8 mb-10 border border-violetpulse/25">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <h2 class="font-serif text-2xl font-bold text-white">BPM ve Fizyolojik Tepki Simülatörü</h2>
+                            <button id="metronome-toggle-btn" onclick="toggleMetronomePulse()" class="px-4 py-2 rounded-xl bg-violetpulse/20 text-violetpulse border border-violetpulse/40 text-xs font-semibold hover:bg-violetpulse hover:text-white transition-all">
+                                Ritim Sesini Aç / Kapat
+                            </button>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between items-end mb-2">
+                                <span class="text-sm text-gray-400">Müzik Temposu (BPM)</span>
+                                <span id="bpm-value-display" class="font-mono text-3xl font-bold text-goldwarm">75 BPM</span>
+                            </div>
+                            <input type="range" id="bpm-slider" min="50" max="170" value="75" class="w-full">
+                            <div class="flex justify-between text-xs text-gray-500 mt-1">
+                                <span>50 BPM (Derin Uyku)</span>
+                                <span>100 BPM (Tempolu Yürüyüş)</span>
+                                <span>170 BPM (Yüksek Yoğunluklu Koşu)</span>
+                            </div>
+                        </div>
+
+                        <!-- Hazır Senaryo Butonları -->
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                            <button onclick="setBpmPreset(58)" class="p-2.5 rounded-xl bg-white/5 hover:bg-white/10 text-xs text-gray-200 font-medium">Uyku & Meditasyon (58)</button>
+                            <button onclick="setBpmPreset(80)" class="p-2.5 rounded-xl bg-white/5 hover:bg-white/10 text-xs text-gray-200 font-medium">Dinlenme & Odak (80)</button>
+                            <button onclick="setBpmPreset(125)" class="p-2.5 rounded-xl bg-white/5 hover:bg-white/10 text-xs text-gray-200 font-medium">Kardiyo & Bisiklet (125)</button>
+                            <button onclick="setBpmPreset(155)" class="p-2.5 rounded-xl bg-white/5 hover:bg-white/10 text-xs text-gray-200 font-medium">Sprint & Güç (155)</button>
+                        </div>
+                    </div>
+
+                    <!-- Sağ: Canlı Kalp & Biyometrik Gösterge -->
+                    <div class="lg:col-span-5 bg-midnight/85 rounded-2xl p-6 border border-white/10 text-center space-y-4">
+                        <div class="inline-flex items-center justify-center w-24 h-24 rounded-full bg-coralsoft/15 mx-auto">
+                            <svg id="beating-heart-icon" class="w-12 h-12 text-coralsoft heart-pulse" style="--beat-duration: 0.8s;" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <div id="bpm-zone-badge" class="inline-block px-3 py-1 rounded-full bg-amberaccent/20 text-goldwarm text-xs font-semibold mb-2">
+                                Dinlenme & Parasempatik Bölge
+                            </div>
+                            <h4 id="bpm-effect-title" class="font-serif text-xl font-bold text-white">Dengeli Kalp Atışı ve Sakin Solunum</h4>
+                            <p id="bpm-effect-desc" class="text-xs text-gray-400 mt-2 leading-relaxed">
+                                Kalp atışınız dakikada 65-80 aralığına uyum sağlar. Kan basıncı dengelenir, kas gerginliği azalır ve zihinsel berraklık korunur.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fiziksel Performans Bulguları -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="glass-panel rounded-2xl p-6">
+                    <div class="text-2xl font-serif font-bold text-goldwarm mb-2">%15 Daha Fazla Dayanıklılık</div>
+                    <p class="text-sm text-gray-300 leading-relaxed">
+                        Spor bilimcisi Dr. Costas Karageorghis'in araştırmalarına göre ritmik müzik, egzersiz sırasındaki yorgunluk algısını (RPE) %10-12 oranında maskeler ve fiziksel dayanıklılığı %15'e kadar artırır.
+                    </p>
+                </div>
+                <div class="glass-panel rounded-2xl p-6">
+                    <div class="text-2xl font-serif font-bold text-coralsoft mb-2">Oksijen Verimliliği</div>
+                    <p class="text-sm text-gray-300 leading-relaxed">
+                        Adım veya pedal hızını müziğin temposuyla eşleştiren sporcular, aynı hızda müzik olmadan çalışanlara kıyasla %7'ye varan oranda daha az oksijen tüketerek daha yüksek enerji verimliliği sağlar.
+                    </p>
+                </div>
+                <div class="glass-panel rounded-2xl p-6">
+                    <div class="text-2xl font-serif font-bold text-violetpulse mb-2">Derin Uyku Mimarisi</div>
+                    <p class="text-sm text-gray-300 leading-relaxed">
+                        Uyumadan önce 45 dakika boyunca 60 BPM civarında yavaş tempolu enstrümantal müzik dinlemek, uykuya dalma süresini kısaltır ve yavaş dalga (derin) uyku evresini uzatır.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- SAYFA 5: TARİH VE KÜLTÜR (#tarih)                         -->
+        <!-- ========================================================= -->
+        <section id="page-tarih" class="page-view">
+            <div class="mb-10">
+                <span class="text-xs font-bold uppercase tracking-widest text-emerald-400">Bölüm 04 • Kültürel Miras & Tarih</span>
+                <h1 class="font-serif text-3xl sm:text-5xl font-bold text-white mt-2">Ritüelden Tedaviye: Müziğin Kadim Yolculuğu</h1>
+                <p class="text-gray-300 mt-3 max-w-3xl text-base leading-relaxed">
+                    İnsanlık tarihi boyunca müzik yalnızca bir eğlence aracı değil; toplulukları birleştiren kutsal bir bağ ve bedensel-ruhsal hastalıkları iyileştiren bilimsel bir tedavi yöntemi olmuştur.
+                </p>
+            </div>
+
+            <!-- Zaman Çizelgesi -->
+            <div class="relative border-l-2 border-amberaccent/30 ml-4 sm:ml-8 space-y-8 pb-4">
+                <!-- Dönem 1 -->
+                <div class="relative pl-8 sm:pl-10">
+                    <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-midnight border-4 border-amberaccent"></span>
+                    <div class="glass-panel rounded-2xl p-6">
+                        <span class="text-xs font-mono text-goldwarm">M.Ö. 40.000 • Paleolitik Çağ</span>
+                        <h3 class="font-serif text-xl font-bold text-white mt-1">İlk Kemik Flütler ve Kabile Ritüelleri</h3>
+                        <p class="text-sm text-gray-300 mt-2 leading-relaxed">
+                            Almanya'daki Hohle Fels mağarasında bulunan akbaba kemiğinden yapılmış 40.000 yıllık flüt, insanlığın konuşma dilinden bile önce müzikal ifadeyi keşfettiğini gösterir. Ritim ve şarkılar, erken insan topluluklarında güven ve dayanışma hormonu oksitosini tetikleyerek hayatta kalmayı kolaylaştırdı.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Dönem 2 -->
+                <div class="relative pl-8 sm:pl-10">
+                    <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-midnight border-4 border-coralsoft"></span>
+                    <div class="glass-panel rounded-2xl p-6">
+                        <span class="text-xs font-mono text-coralsoft">M.Ö. 6. Yüzyıl • Antik Yunan ve Pisagor</span>
+                        <h3 class="font-serif text-xl font-bold text-white mt-1">"Kürelerin Müziği" ve Matematiksel Armoni</h3>
+                        <p class="text-sm text-gray-300 mt-2 leading-relaxed">
+                            Pisagor, tel uzunlukları ile ses perdeleri arasındaki matematiksel oranları keşfederek müziği kozmik düzenin bir yansıması olarak tanımladı. Platon ve Aristoteles ise farklı müzik modlarının (makamların) insan karakteri ve ruh sağlığı üzerindeki iyileştirici etkilerini felsefelerinin merkezine yerleştirdi.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Dönem 3 -->
+                <div class="relative pl-8 sm:pl-10">
+                    <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-midnight border-4 border-violetpulse"></span>
+                    <div class="glass-panel rounded-2xl p-6">
+                        <span class="text-xs font-mono text-violetpulse">9. – 11. Yüzyıl • Farabi ve İbn-i Sina</span>
+                        <h3 class="font-serif text-xl font-bold text-white mt-1">İslam Medeniyetinde Müzikle Tedavi Kuramı</h3>
+                        <p class="text-sm text-gray-300 mt-2 leading-relaxed">
+                            Büyük filozof ve müzik kuramcısı <strong>Farabi</strong>, <em>Kitabü'l-Musiki'l-Kebir</em> adlı eserinde makamların insan psikolojisine ve günün saatlerine göre etkilerini sınıflandırdı. <strong>İbn-i Sina</strong> ise <em>El-Kanun fi't-Tıb</em> eserinde nabız atışları ile müzikal ritimler arasındaki ilişkiyi inceleyerek melankoli ve sinir hastalıklarında müzik terapisini reçete etti.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Dönem 4 -->
+                <div class="relative pl-8 sm:pl-10">
+                    <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-midnight border-4 border-emerald-400"></span>
+                    <div class="glass-panel rounded-2xl p-6 border border-emerald-500/20">
+                        <span class="text-xs font-mono text-emerald-400">15. – 18. Yüzyıl • Osmanlı Darüşşifaları</span>
+                        <h3 class="font-serif text-xl font-bold text-white mt-1">Edirne II. Bayezid Külliyesi ve Makam Şifası</h3>
+                        <p class="text-sm text-gray-300 mt-2 leading-relaxed">
+                            Osmanlı tıbbında akıl ve ruh hastalıkları, Avrupa'daki karanlık yöntemlerin aksine su sesi, güzel kokular ve Türk müziği makamlarıyla tedavi ediliyordu. Örneğin <strong>Rast</strong> makamı sevinç ve huzur verirken, <strong>Uşşak</strong> makamı uyku ve dinginlik sağlıyor; <strong>İsfahan</strong> makamı ise zihni açıp hafızayı güçlendiriyordu.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Dönem 5 -->
+                <div class="relative pl-8 sm:pl-10">
+                    <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-midnight border-4 border-sky-400"></span>
+                    <div class="glass-panel rounded-2xl p-6">
+                        <span class="text-xs font-mono text-sky-400">Günümüz • Modern Nöromüzikoloji</span>
+                        <h3 class="font-serif text-xl font-bold text-white mt-1">fMRI Görüntüleme ve Klinik Müzik Terapisi</h3>
+                        <p class="text-sm text-gray-300 mt-2 leading-relaxed">
+                            Günümüzde fonksiyonel MR (fMRI) ve EEG teknolojileri sayesinde binlerce yıllık bu kadim bilgelik laboratuvar ortamında doğrulanmaktadır. Müzik terapisi bugün parkinson rehabilitasyonundan otizm spektrum desteğine, yoğun bakım ünitelerinden travma terapisine kadar modern tıbbın ayrılmaz bir parçasıdır.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Alt Bilgi (Footer) -->
+    <footer class="relative z-10 border-t border-white/10 bg-obsidian/80 backdrop-blur-md mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-2">
+                <span class="font-serif text-lg font-bold text-white">muzikveinsan</span>
+                <span class="text-xs text-gray-500">• Sesin Bilimi ve Sanatı</span>
+            </div>
+            <div class="flex flex-wrap justify-center gap-5 text-xs text-gray-400">
+                <a href="#anasayfa" data-route="anasayfa" class="hover:text-goldwarm transition-colors">Ana Sayfa</a>
+                <a href="#beyin" data-route="beyin" class="hover:text-goldwarm transition-colors">Beyin</a>
+                <a href="#duygu" data-route="duygu" class="hover:text-goldwarm transition-colors">Duygu</a>
+                <a href="#beden" data-route="beden" class="hover:text-goldwarm transition-colors">Beden</a>
+                <a href="#tarih" data-route="tarih" class="hover:text-goldwarm transition-colors">Tarih</a>
+            </div>
+            <p class="text-xs text-gray-500">© 2026 muzikveinsan. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <!-- ========================================================= -->
+    <!-- JAVASCRIPT: SPA YÖNLENDİRME, GÖRSELLEŞTİRME & WEB AUDIO   -->
+    <!-- ========================================================= -->
+    <script>
+        /* -----------------------------------------------------------
+           1. SPA SANAL SAYFA YÖNLENDİRME SİSTEMİ (URL HASH DESTEKLİ)
+        ----------------------------------------------------------- */
+        const validRoutes = ['anasayfa', 'beyin', 'duygu', 'beden', 'tarih'];
+
+        function navigateTo(route, updateHash = true) {
+            if (!validRoutes.includes(route)) {
+                route = 'anasayfa';
+            }
+
+            // URL hash güncelle
+            if (updateHash && window.location.hash !== '#' + route) {
+                history.pushState(null, '', '#' + route);
+            }
+
+            // Tüm sanal sayfaları gizle
+            document.querySelectorAll('.page-view').forEach(section => {
+                section.classList.remove('visible');
+                section.classList.remove('active');
+            });
+
+            // Hedef sanal sayfayı yumuşak geçişle göster
+            const targetSection = document.getElementById('page-' + route);
+            if (targetSection) {
+                targetSection.classList.add('active');
+                requestAnimationFrame(() => {
+                    requestAnimationFrame(() => {
+                        targetSection.classList.add('visible');
+                    });
+                });
+            }
+
+            // Üst menü aktif link vurgusu
+            document.querySelectorAll('.nav-link').forEach(link => {
+                if (link.getAttribute('data-route') === route) {
+                    link.classList.add('active-nav', 'text-white');
+                    link.classList.remove('text-gray-300');
+                } else {
+                    link.classList.remove('active-nav', 'text-white');
+                    link.classList.add('text-gray-300');
+                }
+            });
+
+            // Mobil menü aktif link vurgusu ve menüyü kapatma
+            document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                if (link.getAttribute('data-route') === route) {
+                    link.classList.add('bg-amberaccent/15', 'text-goldwarm');
+                } else {
+                    link.classList.remove('bg-amberaccent/15', 'text-goldwarm');
+                }
+            });
+            closeMobileMenu();
+
+            // Sayfa başına yumuşak kaydır
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+
+            // Ana sayfaya dönüldüyse canvas boyutunu yeniden hesapla
+            if (route === 'anasayfa') {
+                resizeHeroCanvas();
+            }
+        }
+
+        // Bağlantılara tıklama dinleyicileri
+        document.querySelectorAll('[data-route]').forEach(el => {
+            el.addEventListener('click', (e) => {
+                e.preventDefault();
+                const route = el.getAttribute('data-route');
+                navigateTo(route);
+            });
+        });
+
+        // Tarayıcı geri/ileri tuşları için hashchange dinleyicisi
+        window.addEventListener('hashchange', () => {
+            const currentHash = window.location.hash.replace('#', '');
+            navigateTo(currentHash || 'anasayfa', false);
+        });
+
+        // Mobil Menü Açma / Kapama
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('menu-icon-open');
+        const iconClose = document.getElementById('menu-icon-close');
+
+        function closeMobileMenu() {
+            mobileMenu.classList.add('hidden');
+            iconOpen.classList.remove('hidden');
+            iconClose.classList.add('hidden');
+        }
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            if (isHidden) {
+                mobileMenu.classList.remove('hidden');
+                iconOpen.classList.add('hidden');
+                iconClose.classList.remove('hidden');
+            } else {
+                closeMobileMenu();
+            }
+        });
+
+        /* -----------------------------------------------------------
+           2. ANA SAYFA İNTERAKTİF SES DALGASI ANİMASYONU (CANVAS)
+        ----------------------------------------------------------- */
+        const heroCanvas = document.getElementById('heroWaveCanvas');
+        const heroCtx = heroCanvas.getContext('2d');
+        let waveFreq = 1.4;
+        let waveAmp = 32;
+        let wavePhase = 0;
+        let mouseInteractionBoost = 0;
+
+        function resizeHeroCanvas() {
+            if (!heroCanvas || !heroCanvas.parentElement) return;
+            const rect = heroCanvas.parentElement.getBoundingClientRect();
+            heroCanvas.width = rect.width || 400;
+            heroCanvas.height = rect.height || 224;
+        }
+
+        function setHeroWavePreset(freq, amp, label) {
+            waveFreq = freq;
+            waveAmp = amp;
+            const badge = document.getElementById('wave-mode-badge');
+            if (badge) badge.textContent = label;
+        }
+
+        heroCanvas.addEventListener('mousemove', () => {
+            mouseInteractionBoost = 16;
+        });
+        heroCanvas.addEventListener('touchstart', () => {
+            mouseInteractionBoost = 18;
+        }, { passive: true });
+
+        function drawHeroWaves() {
+            if (heroCanvas.width === 0) resizeHeroCanvas();
+            const w = heroCanvas.width;
+            const h = heroCanvas.height;
+            heroCtx.clearRect(0, 0, w, h);
+
+            mouseInteractionBoost *= 0.94;
+            const currentAmp = waveAmp + mouseInteractionBoost;
+
+            const layers = [
+                { color: 'rgba(245, 158, 11, 0.85)', speed: 0.04, offset: 0, ampScale: 1.0, width: 2.5 },
+                { color: 'rgba(251, 113, 133, 0.65)', speed: 0.03, offset: 1.8, ampScale: 0.78, width: 2 },
+                { color: 'rgba(139, 92, 246, 0.55)', speed: 0.02, offset: 3.4, ampScale: 0.58, width: 1.8 }
+            ];
+
+            layers.forEach(layer => {
+                heroCtx.beginPath();
+                heroCtx.strokeStyle = layer.color;
+                heroCtx.lineWidth = layer.width;
+
+                for (let x = 0; x <= w; x += 3) {
+                    const normalizedX = x / w;
+                    // Kenarlara doğru yumuşayan zarf fonksiyonu
+                    const envelope = Math.sin(normalizedX * Math.PI);
+                    const y = (h / 2) + Math.sin(normalizedX * Math.PI * 2 * waveFreq + wavePhase + layer.offset) * (currentAmp * layer.ampScale * envelope);
+                    if (x === 0) heroCtx.moveTo(x, y);
+                    else heroCtx.lineTo(x, y);
+                }
+                heroCtx.stroke();
+            });
+
+            wavePhase += 0.045;
+            requestAnimationFrame(drawHeroWaves);
+        }
+
+        /* -----------------------------------------------------------
+           3. BEYİN VE NÖROLOJİ İNTERAKTİF BÖLGE SEÇİCİ
+        ----------------------------------------------------------- */
+        const brainData = {
+            auditory: {
+                tag: 'Ses İşleme & Analiz',
+                nt: 'Nörotransmitter: Glutamat',
+                title: 'İşitsel Korteks (Temporal Lob)',
+                desc: 'Kulaktan gelen mekanik ses titreşimleri kokleada elektrik sinyallerine dönüştükten sonra ilk olarak işitsel kortekse ulaşır. Burada perde (frekans), tını, armoni ve ritmik örüntüler milisaniyeler içinde ayrıştırılır.',
+                fact: 'Düzenli müzik eğitimi alan bireylerde işitsel korteksin gri madde hacminin %30\'a kadar daha yoğun olduğu gözlemlenmiştir.'
+            },
+            dopamine: {
+                tag: 'Haz & Motivasyon Sistemi',
+                nt: 'Nörotransmitter: Dopamin',
+                title: 'Nucleus Accumbens (Ödül Merkezi)',
+                desc: 'Beyin bir sonraki notayı tahmin etmeye çalışır. Beklenen armoni gerçekleştiğinde veya şaşırtıcı bir melodi zirvesi yaşandığında Nucleus Accumbens yoğun dopamin salgılayarak derin bir haz ve coşku yaratır.',
+                fact: 'Sevilen bir şarkının nakaratından saniyeler önce bile beklenti dopamini yükselmeye başlar.'
+            },
+            hippocampus: {
+                tag: 'Anılar & Çağrışım',
+                nt: 'Nörotransmitter: Asetilkolin',
+                title: 'Hipokampus (Bellek Merkezi)',
+                desc: 'Müzik, yaşadığımız anları duygusal etiketlerle kodlar. Yıllar önce dinlediğiniz bir şarkıyı duyduğunuz anda o günkü kokuyu, mekanı ve duyguları canlı biçimde yeniden yaşamanızı hipokampus sağlar.',
+                fact: 'Müzik eşliğinde öğrenilen bilgiler, sessiz ortamda öğrenilenlere göre uzun süreli belleğe çok daha kalıcı biçimde aktarılır.'
+            },
+            prefrontal: {
+                tag: 'Odaklanma & Planlama',
+                nt: 'Nörotransmitter: Norepinefrin',
+                title: 'Prefrontal Korteks',
+                desc: 'Sözsüz ve düzenli ritme sahip müzikler, dikkati dağıtan iç sesleri susturarak prefrontal korteksin yürütücü işlevlerini, problem çözme kapasitesini ve yaratıcı odaklanmayı destekler.',
+                fact: 'Barok dönem eserleri veya 60 BPM civarındaki enstrümantal müzikler alfa beyin dalgalarını artırarak odaklanmayı kolaylaştırır.'
+            },
+            cerebellum: {
+                tag: 'Ritim & Hareket Koordinasyonu',
+                nt: 'Nörotransmitter: GABA & Dopamin',
+                title: 'Serebellum (Beyincik)',
+                desc: 'Bir şarkıyı dinlerken istemsizce ayağınızla tempo tutmanızın nedeni serebellumdur. Ritim algısı ile motor kas kontrolünü birleştirerek yürüyüş, dans ve enstrüman çalma koordinasyonunu yönetir.',
+                fact: 'Parkinson hastalarında ritmik işitsel ipuçları (RAS), serebellum üzerinden yürüyüş dengesini belirgin şekilde iyileştirir.'
+            }
+        };
+
+        function selectBrainRegion(regionKey) {
+            const info = brainData[regionKey];
+            if (!info) return;
+
+            // SVG düğümlerini güncelle
+            document.querySelectorAll('.brain-node').forEach(node => {
+                if (node.getAttribute('data-region') === regionKey) {
+                    node.classList.add('selected-node');
+                } else {
+                    node.classList.remove('selected-node');
+                }
+            });
+
+            // Metinleri güncelle
+            document.getElementById('brain-tag').textContent = info.tag;
+            document.getElementById('brain-neurotransmitter').textContent = info.nt;
+            document.getElementById('brain-title').textContent = info.title;
+            document.getElementById('brain-desc').textContent = info.desc;
+            document.getElementById('brain-fact').textContent = info.fact;
+        }
+
+        /* -----------------------------------------------------------
+           4. DUYGU & PSİKOLOJİ: WEB AUDIO API FREKANS OYNATICI
+        ----------------------------------------------------------- */
+        const moodConfigs = {
+            stress: {
+                freq: 432,
+                harmonic: 216,
+                title: '432 Hz — Doğal Harmoni',
+                sub: 'Stres azaltıcı sıcak sinüs + alt oktav dinginlik katmanı',
+                recTitle: 'Doğal Dinginlik ve Parasempatik Aktivasyon',
+                recDesc: '60-70 BPM aralığındaki akustik piyano, ney veya ambient yaylılar kalp atışınızı yavaşlatarak "savaş ya da kaç" tepkisini kapatır.'
+            },
+            focus: {
+                freq: 200,
+                binauralBeat: 40, // 200 Hz sol, 240 Hz sağ -> 40 Hz Gama farkı
+                title: '40 Hz Gama — Bilişsel Odak',
+                sub: '200 Hz taşıyıcı üzerinde 40 Hz binaural konsantrasyon dalgası',
+                recTitle: 'Derin Çalışma (Deep Work) ve Zihinsel Berraklık',
+                recDesc: 'Sözsüz elektronik ambient, minimalist piyano veya lo-fi ritimler dikkati dağıtmadan prefrontal korteksi aktif tutar.'
+            },
+            sad: {
+                freq: 528,
+                harmonic: 396,
+                title: '528 Hz — Sıcaklık ve Şefkat',
+                sub: 'Duygusal rahatlama sağlayan yumuşak armonik akor',
+                recTitle: 'Duygusal Katarsis ve İçsel Teselli',
+                recDesc: 'Önce duygularınıza eşlik eden yavaş melankolik bir parça dinleyip ardından umut verici majör tonlara geçmek (İzo Prensibi) ruh halini dengeler.'
+            },
+            sleep: {
+                freq: 174,
+                harmonic: 110,
+                title: '174 Hz — Derin Uyku & Gevşeme',
+                sub: 'Sinir sistemini yavaşlatan düşük frekanslı topraklama tonu',
+                recTitle: 'Uyku Öncesi Yavaş Dalga Hazırlığı',
+                recDesc: 'Yüksek tizlerden arındırılmış, yavaş tempolu çello veya yağmur sesleriyle harmanlanmış ambient tınılar uykuya geçişi hızlandırır.'
+            }
+        };
+
+        let currentMood = 'stress';
+        let audioCtx = null;
+        let isAudioPlaying = false;
+        let osc1 = null;
+        let osc2 = null;
+        let masterGain = null;
+
+        function selectMood(moodKey) {
+            currentMood = moodKey;
+            const cfg = moodConfigs[moodKey];
+            if (!cfg) return;
+
+            // Buton kenarlıklarını güncelle
+            document.querySelectorAll('.mood-btn').forEach(btn => {
+                if (btn.getAttribute('data-mood') === moodKey) {
+                    btn.classList.add('border-amberaccent/60', 'bg-white/5');
+                    btn.classList.remove('border-white/10');
+                } else {
+                    btn.classList.remove('border-amberaccent/60', 'bg-white/5');
+                    btn.classList.add('border-white/10');
+                }
+            });
+
+            // Bilgi alanlarını güncelle
+            document.getElementById('mood-rec-title').textContent = cfg.recTitle;
+            document.getElementById('mood-rec-desc').textContent = cfg.recDesc;
+            document.getElementById('player-freq-title').textContent = cfg.title;
+            document.getElementById('player-freq-sub').textContent = cfg.sub;
+            document.getElementById('player-hz-display').textContent = cfg.binauralBeat ? '40 Hz' : cfg.freq;
+
+            // Eğer ses çalıyorsa frekansı yumuşakça güncelle
+            if (isAudioPlaying && audioCtx && osc1 && osc2) {
+                const now = audioCtx.currentTime;
+                osc1.frequency.setTargetAtTime(cfg.freq, now, 0.2);
+                const secondFreq = cfg.binauralBeat ? (cfg.freq + cfg.binauralBeat) : cfg.harmonic;
+                osc2.frequency.setTargetAtTime(secondFreq, now, 0.2);
+            }
+        }
+
+        function toggleTherapyAudio() {
+            if (isAudioPlaying) {
+                stopTherapyAudio();
+            } else {
+                startTherapyAudio();
+            }
+        }
+
+        function startTherapyAudio() {
+            try {
+                const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                if (!audioCtx) {
+                    audioCtx = new AudioContextClass();
+                }
+                if (audioCtx.state === 'suspended') {
+                    audioCtx.resume();
+                }
+
+                const cfg = moodConfigs[currentMood];
+                const volSlider = document.getElementById('volume-slider');
+                const targetGain = (volSlider.value / 100) * 0.25;
+
+                masterGain = audioCtx.createGain();
+                masterGain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+                masterGain.gain.exponentialRampToValueAtTime(Math.max(0.001, targetGain), audioCtx.currentTime + 0.8);
+                masterGain.connect(audioCtx.destination);
+
+                // Stereo ayırıcı (binaural etki için)
+                const merger = audioCtx.createChannelMerger(2);
+
+                osc1 = audioCtx.createOscillator();
+                osc1.type = 'sine';
+                osc1.frequency.setValueAtTime(cfg.freq, audioCtx.currentTime);
+
+                osc2 = audioCtx.createOscillator();
+                osc2.type = 'sine';
+                const secondFreq = cfg.binauralBeat ? (cfg.freq + cfg.binauralBeat) : cfg.harmonic;
+                osc2.frequency.setValueAtTime(secondFreq, audioCtx.currentTime);
+
+                osc1.connect(merger, 0, 0);
+                osc2.connect(merger, 0, 1);
+                merger.connect(masterGain);
+
+                osc1.start();
+                osc2.start();
+                isAudioPlaying = true;
+
+                // UI Güncelle
+                document.getElementById('play-icon').classList.add('hidden');
+                document.getElementById('stop-icon').classList.remove('hidden');
+                document.getElementById('audio-btn-text').textContent = 'Terapi Sesini Durdur';
+                document.getElementById('audio-status-dot').classList.replace('bg-gray-600', 'bg-emerald-400');
+                document.getElementById('audio-status-dot').classList.add('animate-ping');
+                document.getElementById('audio-visualizer-ring').classList.add('border-amberaccent', 'scale-105', 'shadow-lg', 'shadow-amberaccent/20');
+            } catch (err) {
+                console.error('Ses başlatılamadı:', err);
+            }
+        }
+
+        function stopTherapyAudio() {
+            if (masterGain && audioCtx) {
+                masterGain.gain.setTargetAtTime(0.0001, audioCtx.currentTime, 0.15);
+            }
+            setTimeout(() => {
+                if (osc1) { try { osc1.stop(); osc1.disconnect(); } catch(e){} osc1 = null; }
+                if (osc2) { try { osc2.stop(); osc2.disconnect(); } catch(e){} osc2 = null; }
+            }, 250);
+
+            isAudioPlaying = false;
+            document.getElementById('play-icon').classList.remove('hidden');
+            document.getElementById('stop-icon').classList.add('hidden');
+            document.getElementById('audio-btn-text').textContent = 'Terapi Sesini Başlat';
+            document.getElementById('audio-status-dot').classList.replace('bg-emerald-400', 'bg-gray-600');
+            document.getElementById('audio-status-dot').classList.remove('animate-ping');
+            document.getElementById('audio-visualizer-ring').classList.remove('border-amberaccent', 'scale-105', 'shadow-lg', 'shadow-amberaccent/20');
+        }
+
+        // Ses seviyesi kaydırıcısı
+        document.getElementById('volume-slider').addEventListener('input', (e) => {
+            const val = e.target.value;
+            document.getElementById('volume-label').textContent = '%' + val;
+            if (isAudioPlaying && masterGain && audioCtx) {
+                const scaled = (val / 100) * 0.25;
+                masterGain.gain.setTargetAtTime(Math.max(0.0001, scaled), audioCtx.currentTime, 0.08);
+            }
+        });
+
+        /* -----------------------------------------------------------
+           5. BEDEN & PERFORMANS: BPM VE KALP ATIŞI SİMÜLATÖRÜ
+        ----------------------------------------------------------- */
+        const bpmSlider = document.getElementById('bpm-slider');
+        const bpmDisplay = document.getElementById('bpm-value-display');
+        const heartIcon = document.getElementById('beating-heart-icon');
+        let metronomeInterval = null;
+        let isMetronomeOn = false;
+
+        function updateBpmSimulation(bpm) {
+            bpm = parseInt(bpm, 10);
+            bpmSlider.value = bpm;
+            bpmDisplay.textContent = bpm + ' BPM';
+
+            // Kalp animasyon süresi (60 saniye / BPM)
+            const beatSeconds = (60 / bpm).toFixed(3);
+            heartIcon.style.setProperty('--beat-duration', beatSeconds + 's');
+
+            const badge = document.getElementById('bpm-zone-badge');
+            const title = document.getElementById('bpm-effect-title');
+            const desc = document.getElementById('bpm-effect-desc');
+
+            if (bpm < 70) {
+                badge.textContent = 'Derin Gevşeme & Uyku Bölgesi';
+                title.textContent = 'Parasempatik Sinir Sistemi Hakimiyeti';
+                desc.textContent = 'Solunum derinleşir, kan basıncı düşer ve beyin yavaş dalga (alfa/teta) ritmine geçerek hücresel onarımı başlatır.';
+            } else if (bpm < 110) {
+                badge.textContent = 'Dinlenme & Odak Bölgesi';
+                title.textContent = 'Dengeli Kalp Atışı ve Akış Hali';
+                desc.textContent = 'Kalp atışınız doğal dinlenme ritmiyle senkronize olur. Günlük çalışma, okuma ve hafif yürüyüşler için ideal fizyolojik denge sağlanır.';
+            } else if (bpm < 140) {
+                badge.textContent = 'Aerobik & Kardiyo Performans Bölgesi';
+                title.textContent = 'Artan Oksijen Verimliliği ve Ritim Uyumu';
+                desc.textContent = 'Kaslara giden kan akışı hızlanır. Adımlarınızı bu tempoya eşleştirmek yorgunluk algısını geciktirir ve dayanıklılığı artırır.';
+            } else {
+                badge.textContent = 'Yüksek Yoğunluk & Adrenalin Bölgesi';
+                title.textContent = 'Maksimum Güç Patlaması ve Endorfin';
+                desc.textContent = 'Sempatik sinir sistemi aktive olur; adrenalin ve endorfin salınımı zirveye çıkar. Sprint ve yüksek yoğunluklu antrenmanlarda maksimum güç üretilir.';
+            }
+
+            if (isMetronomeOn) {
+                restartMetronomeLoop(bpm);
+            }
+        }
+
+        function setBpmPreset(bpm) {
+            updateBpmSimulation(bpm);
+        }
+
+        bpmSlider.addEventListener('input', (e) => {
+            updateBpmSimulation(e.target.value);
+        });
+
+        function playSoftHeartbeatClick() {
+            try {
+                const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                if (!audioCtx) audioCtx = new AudioContextClass();
+                if (audioCtx.state === 'suspended') audioCtx.resume();
+
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(95, audioCtx.currentTime);
+                osc.frequency.exponentialRampToValueAtTime(42, audioCtx.currentTime + 0.09);
+
+                gain.gain.setValueAtTime(0.18, audioCtx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.1);
+
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + 0.11);
+            } catch (e) {}
+        }
+
+        function restartMetronomeLoop(bpm) {
+            if (metronomeInterval) clearInterval(metronomeInterval);
+            const intervalMs = 60000 / bpm;
+            playSoftHeartbeatClick();
+            metronomeInterval = setInterval(playSoftHeartbeatClick, intervalMs);
+        }
+
+        function toggleMetronomePulse() {
+            const btn = document.getElementById('metronome-toggle-btn');
+            if (isMetronomeOn) {
+                clearInterval(metronomeInterval);
+                metronomeInterval = null;
+                isMetronomeOn = false;
+                btn.textContent = 'Ritim Sesini Aç / Kapat';
+                btn.classList.remove('bg-violetpulse', 'text-white');
+            } else {
+                isMetronomeOn = true;
+                btn.textContent = 'Ritim Sesini Durdur';
+                btn.classList.add('bg-violetpulse', 'text-white');
+                restartMetronomeLoop(parseInt(bpmSlider.value, 10));
+            }
+        }
+
+        /* -----------------------------------------------------------
+           6. SAYFA YÜKLENDİĞİNDE BAŞLATMA
+        ----------------------------------------------------------- */
+        window.addEventListener('resize', resizeHeroCanvas);
+
+        window.onload = function() {
+            resizeHeroCanvas();
+            drawHeroWaves();
+            updateBpmSimulation(75);
+
+            // Başlangıç URL hash kontrolü
+            const initialRoute = window.location.hash.replace('#', '') || 'anasayfa';
+            navigateTo(initialRoute, false);
+        };
+    </script>
+</body>
+</html>
