@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Snow Globe</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        overflow: hidden;
+        background: #3a2e55;
+      }
+      canvas {
+        display: block;
+        width: 100vw;
+        height: 100vh;
+        touch-action: none;
+      }
+      canvas:focus-visible {
+        outline: 2px solid #fff0d2;
+        outline-offset: -4px;
+      }
+      .hand {
+        position: fixed;
+        top: 0;
+        left: 0;
+        pointer-events: none;
+        /* The grip point, so it turns and squeezes around where it holds. */
+        transform-origin: 51.25% 45%;
+        filter: drop-shadow(0 6px 10px rgb(20 10 30 / 0.35));
+        will-change: transform;
+      }
+      .hand svg {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+      .hand[hidden],
+      .hand .closed,
+      .hand[data-closed] .open {
+        display: none;
+      }
+      .hand[data-closed] .closed {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
